@@ -1,0 +1,10 @@
+你将收到 method2 的实体识别结果。
+请删除不合理实体，不能新增，也不能修改 entity/type。
+
+文本：
+{sentence}
+
+method2 结果：
+{entity_list}
+
+请输出最终实体（JSON 数组）。

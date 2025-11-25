@@ -1,0 +1,21 @@
+你将融合 method3（高精度）与 method4（高召回）的实体列表。
+
+规则：
+1. 只能保留来自 method3 或 method4 的实体
+2. 不能新增实体
+3. 不得修改 entity/type
+4. 根据文本判断是否应该保留
+
+文本：
+{sentence}
+
+method1：
+{m1}
+
+method3：
+{m3}
+
+method4：
+{m4}
+
+请输出最终融合结果（JSON 数组）。

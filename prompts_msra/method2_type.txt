@@ -1,0 +1,15 @@
+你将收到一组候选片段（JSON 数组），请判断哪些是命名实体。
+
+实体类型仅允许：ORG, PER, LOC
+非实体片段请直接忽略，不要输出。
+
+输出格式（JSON 数组）：
+[
+  {"entity": "...", "type": "ORG|PER|LOC"}
+]
+
+文本：
+{sentence}
+
+候选片段：
+{entity_list}
